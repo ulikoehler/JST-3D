@@ -1,0 +1,13 @@
+# Local research and build artifacts
+.research/
+.venv-research/
+build/
+.tmp/
+
+# Rust build output
+tools/f3d2cq/target/
+
+# Python cache/test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
